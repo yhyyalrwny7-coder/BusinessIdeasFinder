@@ -1,0 +1,60 @@
+QMainWindow, QWidget {
+    background-color: #1E1E2E;
+    color: #FFFFFF;
+    font-family: Arial;
+    font-size: 14px;
+}
+
+QLabel {
+    color: #FFD700;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 4px;
+}
+
+QComboBox {
+    background-color: #2A2A3E;
+    color: #FFFFFF;
+    border: 2px solid #38BDF8;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #2A2A3E;
+    color: #FFFFFF;
+    selection-background-color: #38BDF8;
+}
+
+QCheckBox {
+    color: #FFFFFF;
+    font-size: 13px;
+    padding: 5px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #38BDF8;
+    border-radius: 4px;
+    background-color: #2A2A3E;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #38BDF8;
+}
+
+QPushButton {
+    background-color: #38BDF8;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 35px;
+}
+
+QPushButton:hover {
+    background-color: #0EA5E9;
+}
